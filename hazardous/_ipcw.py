@@ -1,7 +1,7 @@
 import numpy as np
 from lifelines import KaplanMeierFitter
 from scipy.interpolate import interp1d
-from sklearn.base import clone
+from sklearn.base import BaseEstimator, clone
 from sklearn.ensemble import HistGradientBoostingClassifier
 from sklearn.utils.validation import check_is_fitted
 from sklearn.base import BaseEstimator
